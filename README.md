@@ -81,3 +81,10 @@ curl -s http://127.0.0.1:8000/chat \
   -H 'Content-Type: application/json' \
   -d '{"message": "Find customer C001"}'
 ```
+
+
+## Work with me
+
+Building an AI agent with MCP tools? I offer 1:1 AI security reviews and Agentic AI mentoring on weekends (IST):
+
+**[Book a session on Topmate](https://topmate.io/ashis_deb)** — agent threat modelling, MCP tool permissions, prompt-injection defence, and GenAI/AI-security interview prep.
